@@ -6,6 +6,7 @@ import {
   Route,
   Navigate,
 } from "react-router-dom";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 // --- Components ---
 import Login from "./components/Login";
@@ -78,6 +79,7 @@ function App() {
           />
         </Route>
       </Routes>
+      <SpeedInsights />
     </Router>
   );
 }
